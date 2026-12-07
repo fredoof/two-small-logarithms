@@ -1,0 +1,7 @@
+FINITE CHECKS PASSED. 82 periodic pieces, 7 phase root disks, Schur 4/6/6, 1002 physical units, 6832 grid entries and 6 uniform disks for z >= 39.
+FINITE TRANSFER TIE k=95 z=80 at m=10^(20,60,100). Relative digits: 49 entries 19/59/99, seven characteristic coefficients 19/59/99.
+FINITE TRANSFER TIE k=95 z=41 at m=10^(20,60,100). Relative digits: 49 entries 19/59/99, seven characteristic coefficients 19/59/99.
+38 [0.006872341678155298,0.006872341678155299]
+40 [-0.041975052302779842,-0.041975052302779841]
+77 [0.018839588749944373,0.018839588749944374]
+79 [-0.006177714416057142,-0.006177714416057141]

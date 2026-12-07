@@ -1,0 +1,1 @@
+FINITE CHECKS PASSED. 6832 stored individual intervals and 61 fine minima; 6 neighboring branches; 2 defining-row transitions of 1004 units, 6 finite transfer/phase comparisons; 60 census points and 117 target prices; mixed prime 53.

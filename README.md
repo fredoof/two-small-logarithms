@@ -18,4 +18,4 @@ For integers 1 ≤ a < b and N ≥ 1 let A = log(1 + a/N) and B = log(1 + b/N). 
 
 ## This copy
 
-The repository holds the PDF only. The programs and data files named in Appendix B of the paper are not included in this copy.
+The repository holds the PDF and, in [`supplement/`](supplement/), the 27 programs and data files named in Appendix B of the paper (exact arithmetic and outward interval checks; `supplement/README.txt` lists the commands and their expected last lines). The same files as one archive are attached to the release: `two-logs-supplement-2026-12-06.zip`, SHA-256 `4dbc528c2c8d6569ff47dda4b20b56d229f57b1a6051b2cb58bea6212610fa44`. The supplement was added on 7 December 2026, after the PDF.

@@ -1,0 +1,134 @@
+{
+  "physical": [
+    {
+      "z": 39,
+      "prime": 65537,
+      "orders": [
+        32,
+        33
+      ],
+      "steps": 1004,
+      "rank": 4,
+      "contact": [
+        3040,
+        3135
+      ],
+      "entries": 36,
+      "constraints": 3
+    },
+    {
+      "z": 80,
+      "prime": 65537,
+      "orders": [
+        32,
+        33
+      ],
+      "steps": 1004,
+      "rank": 4,
+      "contact": [
+        3040,
+        3135
+      ],
+      "entries": 36,
+      "constraints": 3
+    }
+  ],
+  "values": [
+    {
+      "z": 39,
+      "power": 20,
+      "steps": 1004,
+      "matrix_entries": 36,
+      "matrix_relative_digits": 19,
+      "characteristic_relative_digits_X0_to_X5": [
+        19,
+        19,
+        19,
+        19,
+        19,
+        20
+      ],
+      "phase_sha256": "5fc03decd1582636df066426f82790db26ad1ede48c6108c79811b040e3a5d05"
+    },
+    {
+      "z": 39,
+      "power": 60,
+      "steps": 1004,
+      "matrix_entries": 36,
+      "matrix_relative_digits": 59,
+      "characteristic_relative_digits_X0_to_X5": [
+        59,
+        59,
+        59,
+        59,
+        59,
+        60
+      ],
+      "phase_sha256": "5fc03decd1582636df066426f82790db26ad1ede48c6108c79811b040e3a5d05"
+    },
+    {
+      "z": 39,
+      "power": 100,
+      "steps": 1004,
+      "matrix_entries": 36,
+      "matrix_relative_digits": 99,
+      "characteristic_relative_digits_X0_to_X5": [
+        99,
+        99,
+        99,
+        99,
+        99,
+        100
+      ],
+      "phase_sha256": "5fc03decd1582636df066426f82790db26ad1ede48c6108c79811b040e3a5d05"
+    },
+    {
+      "z": 80,
+      "power": 20,
+      "steps": 1004,
+      "matrix_entries": 36,
+      "matrix_relative_digits": 19,
+      "characteristic_relative_digits_X0_to_X5": [
+        19,
+        19,
+        19,
+        19,
+        19,
+        20
+      ],
+      "phase_sha256": "a034561c336e6bdbff132983713ae6705834cbc6348614001dd3cb6448f3524d"
+    },
+    {
+      "z": 80,
+      "power": 60,
+      "steps": 1004,
+      "matrix_entries": 36,
+      "matrix_relative_digits": 59,
+      "characteristic_relative_digits_X0_to_X5": [
+        59,
+        59,
+        59,
+        59,
+        59,
+        60
+      ],
+      "phase_sha256": "a034561c336e6bdbff132983713ae6705834cbc6348614001dd3cb6448f3524d"
+    },
+    {
+      "z": 80,
+      "power": 100,
+      "steps": 1004,
+      "matrix_entries": 36,
+      "matrix_relative_digits": 99,
+      "characteristic_relative_digits_X0_to_X5": [
+        99,
+        99,
+        99,
+        99,
+        99,
+        100
+      ],
+      "phase_sha256": "a034561c336e6bdbff132983713ae6705834cbc6348614001dd3cb6448f3524d"
+    }
+  ]
+}
